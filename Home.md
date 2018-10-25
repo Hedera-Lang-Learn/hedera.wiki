@@ -1,1 +1,1 @@
-Welcome to the hedera wiki!
+Welcome to the Hedera Language Learning Project wiki!
