@@ -9,3 +9,6 @@ Types of Set Lists
 * grade level lists
 * business vocabulary 
 * tourist vocabulary
+
+
+Vocabulary: Word Data Model
