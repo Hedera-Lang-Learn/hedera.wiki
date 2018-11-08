@@ -1,0 +1,1 @@
+Here is a picture of our whiteboard. This is to help Vittorio
