@@ -20,7 +20,8 @@ Learner (registered user)
 * I would like to bookmark my place in text so that I can come back to it easily.
 * I would like to see a progress bar as I read so that I know how much is left in my current text.
 * Vocabulary management
-* Teacher  (class)
+
+Teacher  (class)
 * Like Learner but can…
 * Can create texts and share them
 * Can create groups of texts and share them
