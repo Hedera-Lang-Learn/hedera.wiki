@@ -1,4 +1,10 @@
-an in-progress description of the way of structuring lexical identifiers that James described on 2018-11-09
+The **lemma lattices** approach, outlined by James at the meeting on 2018-11-09, will allow referring of lexical items at whatever level of granularity is known or appropriate.
+
+Benefits of this approach include:
+
+* handling of homographs (both before and after disambiguation)
+* optionally treating lexicalised inflected forms as first-class vocabulary items
+* optionally handling distinct word senses
 
 ## Previous Descriptions
 
