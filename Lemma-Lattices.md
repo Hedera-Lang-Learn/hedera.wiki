@@ -1,4 +1,4 @@
-in progress description of the way of structuring lexical identifiers that James described on 2018-11-09
+an in-progress description of the way of structuring lexical identifiers that James described on 2018-11-09
 
 ## Previous Descriptions
 
