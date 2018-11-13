@@ -43,4 +43,8 @@ Then we'd also have:
 
 Note that we don't _have_ to have a node for every form, only those we want to unambiguously refer to.
 
-I've been talking as if the nodes are lemmas or forms (or potentially other things) but it occurs to me it's not quite correct to type them this way. `50` _could_ be taken to mean "the lemma sum" OR it could be taken to mean "one of the forms of the lemma sum we just don't know/care which". It's not clear to me this is a distinction we need to make.
+I've been talking as if the nodes are lemmas or forms (or potentially other things) but it occurs to me it's not quite correct to type them this way. `50` _could_ be taken to mean "the lemma sum" OR it could be taken to mean "one of the forms of the lemma sum we just don't know/care which". It's not clear to me this is a distinction we need to make. I _guess_ it's possible that we might want to attach some property to a lemma which it doesn't make sense to say applies to the forms of that lemma. We'll have to flesh out some of the nuances here.
+
+We also may have notions of properties on nodes that are just defaults and which are overridden by children. Glosses are are great example of this where we may have a default for an entire lemma but override specific senses or even specific forms.
+
+Note that inheritance of properties (including with how to resolve diamond conflicts) need not be backed into this app.
