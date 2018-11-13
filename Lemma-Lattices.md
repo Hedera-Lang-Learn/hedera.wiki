@@ -31,4 +31,13 @@ All that would be in the lemma lattices model would be:
 | 101 | {}         |
 | 102 | {}         |      
 
-An ambiguous "est" in a text would be tagged as `100` and if, say, disambiguated as a form of "sum" would then be retagged as `101`.
+An ambiguous "est" in a text would be tagged as `100` and if, say, disambiguated as a form of "sum", would then be retagged as `101`.
+
+"sum" as a lemma (as opposed to form) would also have a node. Let's say `50`. Then we'd also have:
+
+| pk  | childset                           |
+| --- | ---------------------------------- |
+| 50  | {101, ...other forms of "sum"... } |
+
+Note that we don't _have_ to have a node for every form, only those we want to unambiguously refer to.
+
