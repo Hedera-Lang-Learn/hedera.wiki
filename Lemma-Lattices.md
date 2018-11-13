@@ -33,11 +33,14 @@ All that would be in the lemma lattices model would be:
 
 An ambiguous "est" in a text would be tagged as `100` and if, say, disambiguated as a form of "sum", would then be retagged as `101`.
 
-"sum" as a lemma (as opposed to form) would also have a node. Let's say `50`. Then we'd also have:
+"sum" as a lemma (as opposed to form) would also have a node. Let's say `50`. Of course, "sum" the form could also have a node. Let's say `83`.
 
-| pk  | childset                           |
-| --- | ---------------------------------- |
-| 50  | {101, ...other forms of "sum"... } |
+Then we'd also have:
+
+| pk  | childset                               |
+| --- | -------------------------------------- |
+| 50  | {83, 101, ...other forms of "sum"... } |
 
 Note that we don't _have_ to have a node for every form, only those we want to unambiguously refer to.
 
+I've been talking as if the nodes are lemmas or forms (or potentially other things) but it occurs to me it's not quite correct to type them this way. `50` _could_ be taken to mean "the lemma sum" OR it could be taken to mean "one of the forms of the lemma sum we just don't know/care which". It's not clear to me this is a distinction we need to make.
