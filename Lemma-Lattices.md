@@ -11,3 +11,24 @@ Benefits of this approach include:
 * [2006 paper](https://www.academia.edu/19660777/A_New_Numbering_System_for_Greek_New_Testament_Lexemes_2006_)
 * [Slides from SBL 2017](https://www.academia.edu/35220175/Linking_Lexical_Resources_for_Biblical_Greek)
 * [Audio+Slides from SBL 2017](https://vimeo.com/243936959)
+
+## App Implementation
+
+I'll build an app initially within Hedera but as this is relevant to many other things, I'll eventually break it out. The model for the lattices themselves could be as simple as:
+
+* pk
+* childset: set of foreign keys back to self
+
+If the underlying database supports querying based on the child set, we avoid the need for a denormalised parent set although it may be necessary for performance to do pre-calculation of ancestors and descendants.
+
+Any node-level information besides the lattice structure itself should preferably live elsewhere. This includes the lemma itself. In other words, if `100` is "ambiguous est" and `101` is "est when sum" and `102` is "est when edo" then those facts will be stored elsewhere but with reference to PKs `100`, `101`, and `102`.
+
+All that would be in the lemma lattices model would be:
+
+| pk  | childset   |
+| --- | ---------- |
+| 100 | {101, 102} |
+| 101 | {}         |
+| 102 | {}         |      
+
+An ambiguous "est" in a text would be tagged as `100` and if, say, disambiguated as a form of "sum" would then be retagged as `101`.
