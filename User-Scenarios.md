@@ -49,9 +49,13 @@ As a teacher, I need to create custom vocabulary lists, to group them and to sha
 
 As a teacher, I need to create several classes based on student academic level, comprehension or knowledge level, invite students to these classes, and associate each or multiple class with texts and vocabulary lists drawn either from my own or from public repository of lists 
 
-## Teacher: managing classes
+## Teacher: assessing the readability of specific content based on my students' knowledge 
 
 As a teacher I need Hedera to tell me what text in chapter 4 my students can read based on a vocabulary list (which represents the current knowledge of my students)
+
+## Teacher: searching for content that matches my students' knowledge
+
+As a teacher I need Hedera to tell me what my students can read based on their current knowledge of vocabulary terms
 
 
 ***
