@@ -1,5 +1,7 @@
 Add specific user scenarios or stories.
 
+# Non registered user
+
 ## Non registered user
 
 As a non (yet) registered user, I would like to quickly and clearly understand what Hedera is and what it does, especially once I register.
@@ -10,6 +12,26 @@ _(Non-logged in user, similar experience to [http://bridge.haverford.edu](http:/
 As a non registered Hedera user, I would like to initially access the Hedera website via an email guest link that allows me to run a text analysis against a fixed list (e.g., Wheelock, ch 1 & 2) and therefore "get a taste" of the benefits of Hedera.
 Since I cannot save this analysis, I would like the option to register.
 
+# Registered user
+
+## Registered user (not faculty): maintaining and using a vocabulary list for search
+
+As a registered user, I need to maintain my vocabulary list, with the option to start with a set list and I need to search for readable text, based on my vocabulary list. 
+
+## Registered user (not faculty): managing search results
+
+When I review the results of a search based on my vocabulary list, I need to know the percentage of the amount of terms that match my vocabulary list, their popularity and length.
+
+## Registered user (not faculty): reading and editing passages
+
+When I read each search result (passage) in the Reading environment, I need to also access my custom glossary.
+I need to insert in the passage my own text (e.g., Pope’s tweets, Catus Petasatus, Winnie Ille Pu) and assign simple metadata (e.g., title, author, date, vetted, and by whom).
+
+## Registered user (not faculty): saving and exporting passages
+When I read and edit each search result (passage) in the Reading environment, I need to save the text that I inserted in my custom vocabulary,  and the passage with the text I inserted in my library.
+I also ned to export the edited passage (with the original and my inserted text) so that I can study it in [Quizlet](https://quizlet.com/) or [StudyBlue](https://www.studyblue.com/).
+
+# Teacher
 
 ## Teacher: finding a readable text 
 
