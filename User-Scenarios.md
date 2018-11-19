@@ -37,6 +37,18 @@ I also ned to export the edited passage (with the original and my inserted text)
 
 As a teacher, I have asked my students to learn 50 words this week and I would like to find a text that contains 90% of those words. If the students have learned the 50 words, then they should be able to read the text without too much difficulty.
 
+## Teacher: managing texts
+
+As a teacher, I need to create custom texts, to group them and to share them and to associate them to individual or combination of vocabulary lists
+
+## Teacher: managing vocabulary lists
+
+As a teacher, I need to create custom vocabulary lists, to group them and to share them and to associate them to individual or combination of classes  
+
+## Teacher: managing classes
+
+As a teacher, I need to create several classes based on student academic level, comprehension or knowledge level, invite students to these classes, and associate each or multiple class with texts and vocabulary lists drawn either from my own or from public repository of lists 
+
 
 ***
 
