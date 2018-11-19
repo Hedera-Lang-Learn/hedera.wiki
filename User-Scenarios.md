@@ -40,5 +40,5 @@ As a teacher, I have asked my students to learn 50 words this week and I would l
 
 ***
 
-(Wireframes of the use cases on this page and on [User Activities by Role](https://github.com/Hedera-Lang-Learn/hedera/wiki/User-Activities-by-Role)
+(Wireframes of the user scenarios listed on this page and on [User Activities by Role](https://github.com/Hedera-Lang-Learn/hedera/wiki/User-Activities-by-Role)
 are depicted on [Hedera-interactionFlow](https://docs.google.com/drawings/d/1YZ5AAVvBgTTXhDgIDxYbSFqg37t5Sep50JFFaes5wfQ/edit?usp=sharing))
