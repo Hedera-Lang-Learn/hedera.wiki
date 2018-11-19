@@ -7,7 +7,7 @@ As a non (yet) registered user, I would like to quickly and clearly understand w
 ## Guest 
 _(Non-logged in user, similar experience to [http://bridge.haverford.edu](http://bridge.haverford.edu))_
 
-As a non registered Hedera user, I would like to initially access the Hedera website via an email guest link that allows me to run a text analysis against a fixed list( e.g., Wheelock, ch 1 & 2) and therefore "get a taste" of the benefits of Hedera.
+As a non registered Hedera user, I would like to initially access the Hedera website via an email guest link that allows me to run a text analysis against a fixed list (e.g., Wheelock, ch 1 & 2) and therefore "get a taste" of the benefits of Hedera.
 Since I cannot save this analysis, I would like the option to register.
 
 
