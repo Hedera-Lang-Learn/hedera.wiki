@@ -1,5 +1,6 @@
 Django App
-+---Python protocol 
+
++ Python protocol 
     module configured in settings.py
 
 
