@@ -1,7 +1,6 @@
 Django App
 
-+ Python protocol 
-    module configured in settings.py
++ Python protocol: module configured in settings.py
 
 
 Different lemmatizers:
