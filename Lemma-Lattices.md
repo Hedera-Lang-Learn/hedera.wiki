@@ -47,4 +47,4 @@ I've been talking as if the nodes are lemmas or forms (or potentially other thin
 
 We also may have notions of properties on nodes that are just defaults and which are overridden by children. Glosses are are great example of this where we may have a default for an entire lemma but override specific senses or even specific forms.
 
-Note that inheritance of properties (including with how to resolve diamond conflicts) need not be backed into this app.
+Note that inheritance of properties (including with how to resolve diamond conflicts) need not be baked into this app.
