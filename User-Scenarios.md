@@ -78,5 +78,37 @@ As a teacher, I want to maintain a separate vocabulary list for each class
 ## 3.10. Teacher: analyzing text
 As a teacher, I want to be able to analyze a text against a subset of a vocabulary list for a class. For example, if my Latin 1 class will eventually cover 20 chapters of Wheelock’s Latin, I may want to prepare readings for them for each chapter and so as the semester goes on I would need to analyze a text against the words in chapter 1, then against the words in chapters 1 and 2, etc.
 
+## Statistic tracking and motivation
+
+## 3.11.
+As a teacher, I want to see all the texts that I’ve read (and when I read them).
+
+## 3.12.
+As a teacher, I want to see what texts I am in the middle of reading.
+
+## 3.13.
+As a teacher, I want to see texts that I haven’t read yet, but have saved for later reading.
+
+## 3.14.
+As a teacher, I would like to be able to share with someone (like a course placement person) a list of the texts that I’ve read.
+
+## 3.15.
+As a teacher, I would like to be able to share with someone (like a new teacher) a list of the vocabulary that I know.
+
+## 3.16.
+As a teacher, I want to see my vocabulary learning progress over time (new words marked as known by week, month, year?)
+
+## 3.17.
+As a teacher, I want to be able to see in which text I first encountered (or learned?) each new word.
+
+## 3.18.
+As a teacher, I want to see my streak of consecutive days (or weeks) studied.
+
+## 3.19.
+As a teacher, I want to see the number of new words that I’ve learned over time.
+
+## 3.20.
+As a teacher, I want to be able to set a daily (or weekly) reading target in terms of a number of words.
+
 
 
