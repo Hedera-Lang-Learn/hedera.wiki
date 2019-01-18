@@ -78,7 +78,7 @@ As a teacher, I want to maintain a separate vocabulary list for each class
 ## 3.10. Teacher: analyzing text
 As a teacher, I want to be able to analyze a text against a subset of a vocabulary list for a class. For example, if my Latin 1 class will eventually cover 20 chapters of Wheelock’s Latin, I may want to prepare readings for them for each chapter and so as the semester goes on I would need to analyze a text against the words in chapter 1, then against the words in chapters 1 and 2, etc.
 
-# 3. Learner
+# 4. Learner
 
 ## Statistic tracking and motivation
 
