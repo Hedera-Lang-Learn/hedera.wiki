@@ -26,6 +26,8 @@ Manage Personal List (adding, deleting, changing of ranking, editing definitions
 1. I want to filter based on tags.
 1. I want to see what other people have liked.
 1. I want to be able to queue texts to read later.
+1. I want to see the next text in a sequence (if there's a sequence) and how readable that is for me now.
+1. I want to receive a recommendation for my next reading that takes into account the new words that I've learned.
 
 # Goals and progress
 1. I want to see how much time I've spent reading.
