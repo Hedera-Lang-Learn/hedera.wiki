@@ -6,7 +6,7 @@ Manage Personal List (adding, deleting, changing of ranking, editing definitions
 
 # Reading a text (user-supplied)
 1. I want to read a thing that I have.
-1. I want to how readable it is, based on my vocabulary.
+1. I want to know how readable it is, based on my vocabulary.
 1. I want to read the text with a personal glossary of my unknown words.
 1. As I am reading, I want to add new known words to my Personal List, with a ranking.
 1. I want to be able to bookmark places in the text. (pagination for longer texts?)
