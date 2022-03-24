@@ -1,9 +1,1 @@
-```mermaid
-Outlined in lemmatization/lemmatizer.lemmatize()
-
-
-flowchart TD
-    A[Raw Text] --> B[Language Service];
-    B --> C{Is word_normalized in cache?]};
-    C -- Yes --> D[return list of lemma strings];
-    C -- No --> E[LatinLexicon];
+[![](https://mermaid.ink/img/pako:eNpNz8FOwzAMgOFXsXwCaXuBHkBs3QGp4sB2QU0PVuK2EU0yJQ4MtX13MgYSPln6v4M9ow6GscIh0nmEU608lHlqX-kTTnyRDrbbB9jdNeSHTAPDkeOH1Xx_g7ufvJ-fE0h4Zw-a9Mjmcb3l_TUvb5wWqNvIkqOHySaB0MPEzhEkidYPqfvvX8ICh7Yhsb7hi9XBd7hBx9GRNeXW-YoVysiOFVZlNdxTnkSh8muh-WxI-GCshIhVT1PiDVKWcPzyGiuJmf9Qbam87n7V-g0RmFmG)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpNz8FOwzAMgOFXsXwCaXuBHkBs3QGp4sB2QU0PVuK2EU0yJQ4MtX13MgYSPln6v4M9ow6GscIh0nmEU608lHlqX-kTTnyRDrbbB9jdNeSHTAPDkeOH1Xx_g7ufvJ-fE0h4Zw-a9Mjmcb3l_TUvb5wWqNvIkqOHySaB0MPEzhEkidYPqfvvX8ICh7Yhsb7hi9XBd7hBx9GRNeXW-YoVysiOFVZlNdxTnkSh8muh-WxI-GCshIhVT1PiDVKWcPzyGiuJmf9Qbam87n7V-g0RmFmG)
